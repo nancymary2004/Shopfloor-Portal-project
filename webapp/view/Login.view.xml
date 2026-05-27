@@ -1,0 +1,49 @@
+<mvc:View controllerName="shopfloor.controller.Login" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:core="sap.ui.core">
+    <Page showHeader="false" enableScrolling="false" class="sfLoginPage">
+        <content>
+            <HBox class="sfLoginSplit" alignItems="Stretch" justifyContent="Start" width="100%">
+                <VBox class="sfLoginBrandPane">
+                    <VBox class="sfLoginBrandUpper" alignItems="Center" justifyContent="Center">
+                        <core:Icon src="sap-icon://factory" class="sfLoginBrandIconLarge" />
+                        <Title text="{i18n>appTitle}" level="H1" titleStyle="H2" class="sfLoginBrandTitle" wrapping="true" />
+                        <HBox class="sfLoginBrandAccent" />
+                        <Text text="{i18n>loginTagline}" class="sfLoginBrandTagline" textAlign="Center" />
+                    </VBox>
+                    <VBox class="sfLoginBrandArt" />
+                </VBox>
+                <VBox class="sfLoginFormPane" alignItems="Center" justifyContent="Center">
+                    <VBox class="sfLoginFormPaneInner" width="100%">
+                        <Title text="{i18n>loginWelcome}" level="H2" titleStyle="H2" class="sfLoginWelcomeTitle" wrapping="true" />
+                        <Text text="{i18n>loginSubtitle}" class="sfLoginWelcomeSubtitle" />
+                        <VBox class="sfLoginFormStack" spacing="2rem">
+                            <VBox class="sfLoginFieldGroup" spacing="0.75rem">
+                                <Label text="{i18n>userId}" labelFor="userId" class="sfLoginFieldLabel" />
+                                <HBox class="sfLoginInputWrap" alignItems="Center" width="100%">
+                                    <core:Icon src="sap-icon://employee" class="sfLoginFieldIcon sfLoginFieldIconLead" />
+                                    <Input id="userId" placeholder="{i18n>userIdPlaceholder}" class="sfLoginInput sfInput">
+                                        <layoutData>
+                                            <FlexItemData growFactor="1" shrinkFactor="1" baseSize="0" />
+                                        </layoutData>
+                                    </Input>
+                                </HBox>
+                            </VBox>
+                            <VBox class="sfLoginFieldGroup" spacing="0.75rem">
+                                <Label text="{i18n>password}" labelFor="password" class="sfLoginFieldLabel" />
+                                <HBox class="sfLoginInputWrap" alignItems="Center" width="100%">
+                                    <core:Icon src="sap-icon://locked" class="sfLoginFieldIcon sfLoginFieldIconLead" />
+                                    <Input id="password" type="Password" placeholder="{i18n>passwordPlaceholder}" class="sfLoginInput sfInput">
+                                        <layoutData>
+                                            <FlexItemData growFactor="1" shrinkFactor="1" baseSize="0" />
+                                        </layoutData>
+                                    </Input>
+                                    <Button id="passwordVisibilityBtn" icon="sap-icon://show" type="Transparent" class="sfLoginEyeBtn" press="onTogglePasswordVisibility" tooltip="Show / hide password" />
+                                </HBox>
+                            </VBox>
+                            <Button id="loginButton" text="{i18n>loginButton}" press="onLoginPress" type="Emphasized" width="100%" class="sfLoginButton" />
+                        </VBox>
+                    </VBox>
+                </VBox>
+            </HBox>
+        </content>
+    </Page>
+</mvc:View>

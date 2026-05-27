@@ -1,0 +1,120 @@
+<mvc:View controllerName="shopfloor.controller.Dashboard" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:core="sap.ui.core" xmlns:f="sap.f">
+    <Page showHeader="true" enableScrolling="true" class="sfDashboardPage">
+        <customHeader>
+            <Toolbar design="Transparent" class="sfShellBarWrap" width="100%">
+                <HBox class="sfShellBarInset" alignItems="Stretch" justifyContent="Start" width="100%">
+                    <HBox class="sfShellBarCard" alignItems="Center" justifyContent="SpaceBetween" width="100%">
+                        <HBox class="sfShellBarGroup sfShellBarLeft" alignItems="Center" gap="1rem">
+                            <HBox class="sfShellBrandRing" alignItems="Center" justifyContent="Center">
+                                <core:Icon src="sap-icon://factory" class="sfShellBrandIcon" />
+                            </HBox>
+                            <VBox class="sfShellTitles" justifyContent="Center" alignItems="Start">
+                                <Title text="Production Control Center" level="H4" titleStyle="H4" class="sfShellTitle" />
+                                <Text text="Live shop floor overview" class="sfShellSubtitle" />
+                            </VBox>
+                        </HBox>
+                        <HBox class="sfShellBarGroup sfShellBarRight" alignItems="Center" gap="1.25rem">
+                            <HBox class="sfShellUserBlock" alignItems="Center" gap="0.85rem">
+                                <HBox class="sfShellUserAvatarRing" alignItems="Center" justifyContent="Center">
+                                    <core:Icon src="sap-icon://person-placeholder" class="sfShellUserAvatarIcon" />
+                                </HBox>
+                                <VBox class="sfShellUserInfo" justifyContent="Center" alignItems="Start">
+                                    <Text text="{shell>/userName}" class="sfShellUserName" />
+                                    <Text text="{shell>/employeeId}" class="sfShellUserMeta" />
+                                </VBox>
+                            </HBox>
+                            <VBox class="sfShellDivider" />
+                            <HBox class="sfShellPlantBlock" alignItems="Center" gap="0.65rem">
+                                <HBox class="sfShellPlantIconWrap" alignItems="Center" justifyContent="Center">
+                                    <core:Icon src="sap-icon://building" class="sfShellPlantIconGlyph" />
+                                </HBox>
+                                <VBox class="sfShellPlantInfo" justifyContent="Center" alignItems="Start">
+                                    <Text text="{shell>/plantName}" class="sfShellPlantName" />
+                                </VBox>
+                                <core:Icon src="sap-icon://slim-arrow-down" class="sfShellChevron" />
+                            </HBox>
+                        </HBox>
+                    </HBox>
+                </HBox>
+            </Toolbar>
+        </customHeader>
+        <content>
+            <VBox class="sfDashboardContent" alignItems="Center" justifyContent="Center">
+                <VBox class="sfHero" alignItems="Center" justifyContent="Center">
+                    <Title text="Production Control Center" level="H1" titleStyle="H1" class="sfMainTitle" />
+                    <Text text="Track planned and production orders from one clean workspace." class="sfMainSubtitle" />
+                    <HBox class="sfAccentLine" />
+                </VBox>
+                <HBox class="sfCardGrid" alignItems="Stretch">
+                    <CustomTile id="plannedOrdersTile" class="sfCard" press="onTilePress">
+                        <content>
+                            <VBox class="sfCardInner" alignItems="Stretch" justifyContent="SpaceBetween">
+                                <VBox class="sfCardHeader">
+                                    <Text text="Planned Orders (Month)" class="sfCardTitle" />
+                                    <Text text="Current period" class="sfCardSubtitle" />
+                                </VBox>
+                                <HBox class="sfCardBody" alignItems="Center" justifyContent="SpaceBetween">
+                                    <HBox class="sfCardIconContainer" alignItems="Center" justifyContent="Center">
+                                        <core:Icon src="sap-icon://calendar" class="sfCardIcon" />
+                                    </HBox>
+                                </HBox>
+                            </VBox>
+                        </content>
+                    </CustomTile>
+                    <CustomTile id="productionOrdersTile" class="sfCard" press="onTilePress">
+                        <content>
+                            <VBox class="sfCardInner" alignItems="Stretch" justifyContent="SpaceBetween">
+                                <VBox class="sfCardHeader">
+                                    <Text text="Production Orders (Month)" class="sfCardTitle" />
+                                    <Text text="Current period" class="sfCardSubtitle" />
+                                </VBox>
+                                <HBox class="sfCardBody" alignItems="Center" justifyContent="SpaceBetween">
+                                    <HBox class="sfCardIconContainer" alignItems="Center" justifyContent="Center">
+                                        <core:Icon src="sap-icon://factory" class="sfCardIcon" />
+                                    </HBox>
+                                </HBox>
+                            </VBox>
+                        </content>
+                    </CustomTile>
+                    <CustomTile id="plannedOrdersYearTile" class="sfCard" press="onTilePress">
+                        <content>
+                            <VBox class="sfCardInner" alignItems="Stretch" justifyContent="SpaceBetween">
+                                <VBox class="sfCardHeader">
+                                    <Text text="Planned Orders (Year)" class="sfCardTitle" />
+                                    <Text text="Year to date" class="sfCardSubtitle" />
+                                </VBox>
+                                <HBox class="sfCardBody" alignItems="Center" justifyContent="SpaceBetween">
+                                    <HBox class="sfCardIconContainer" alignItems="Center" justifyContent="Center">
+                                        <core:Icon src="sap-icon://journey-change" class="sfCardIcon" />
+                                    </HBox>
+                                </HBox>
+                            </VBox>
+                        </content>
+                    </CustomTile>
+                    <CustomTile id="productionOrdersYearTile" class="sfCard" press="onTilePress">
+                        <content>
+                            <VBox class="sfCardInner" alignItems="Stretch" justifyContent="SpaceBetween">
+                                <VBox class="sfCardHeader">
+                                    <Text text="Production Orders (Year)" class="sfCardTitle" />
+                                    <Text text="Year to date" class="sfCardSubtitle" />
+                                </VBox>
+                                <HBox class="sfCardBody" alignItems="Center" justifyContent="SpaceBetween">
+                                    <HBox class="sfCardIconContainer" alignItems="Center" justifyContent="Center">
+                                        <core:Icon src="sap-icon://shipping-status" class="sfCardIcon" />
+                                    </HBox>
+                                </HBox>
+                            </VBox>
+                        </content>
+                    </CustomTile>
+                </HBox>
+            </VBox>
+        </content>
+        <footer>
+            <Toolbar class="sfFooterToolbar">
+                <HBox class="sfFooterContent" alignItems="Center" justifyContent="Center" width="100%">
+                    <Button icon="sap-icon://log" text="{i18n>logout}" iconFirst="true" type="Transparent" class="sfLogoutButton" press="onLogoutPress" />
+                </HBox>
+            </Toolbar>
+        </footer>
+    </Page>
+</mvc:View>

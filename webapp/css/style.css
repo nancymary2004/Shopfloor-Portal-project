@@ -1,0 +1,1147 @@
+html,
+body,
+#content,
+#container,
+#container-uiarea {
+    min-height: 100%;
+}
+
+body.sapUiBody {
+    background: #f4f7fb;
+    color: #1d2b3a;
+}
+
+.sapMApp {
+    background: #f4f7fb;
+}
+
+.sfLoginPage {
+    background: #f4f7fb;
+}
+
+.sfLoginPage .sapMPageEnableScrolling {
+    height: 100vh;
+}
+
+.sfLoginPage .sapMPageContent {
+    min-height: 100vh;
+    padding: 0 !important;
+}
+
+.sfLoginSplit.sapMHBox {
+    min-height: 100vh;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: Inter, "72", "72full", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Left — brand */
+.sfLoginBrandPane.sapMVBox {
+    flex: 1 1 50%;
+    min-width: 0;
+    min-height: 100vh;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(180deg, #eef6ff 0%, #e3efff 55%, #d8e9ff 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.sfLoginBrandPane::before {
+    content: "";
+    position: absolute;
+    left: -20%;
+    right: -20%;
+    bottom: 5.5rem;
+    height: 42%;
+    background: radial-gradient(ellipse 90% 70% at 50% 100%, rgba(180, 210, 245, 0.35) 0%, transparent 72%);
+    pointer-events: none;
+}
+
+.sfLoginBrandUpper.sapMVBox {
+    flex: 1 1 auto;
+    justify-content: center;
+    padding: clamp(1.5rem, 4vh, 3rem) clamp(1.25rem, 3vw, 2.5rem);
+    position: relative;
+    z-index: 1;
+    gap: 0.65rem;
+}
+
+.sfLoginBrandIconLarge {
+    font-size: 3.25rem;
+    color: #1e5aa8;
+    margin-bottom: 0.35rem;
+}
+
+.sfLoginBrandTitle.sapMTitle {
+    color: #0f2744 !important;
+    font-weight: 700;
+    font-size: clamp(1.65rem, 2.8vw, 2.15rem);
+    letter-spacing: -0.03em;
+    text-shadow: none;
+    line-height: 1.15;
+}
+
+.sfLoginBrandAccent {
+    width: 3.25rem;
+    height: 0.3rem;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #2979ff 0%, #1e5aa8 100%);
+    margin: 0.35rem 0 0.15rem;
+}
+
+.sfLoginBrandTagline {
+    color: #5f7089;
+    font-size: 1rem;
+    font-weight: 500;
+    max-width: 20rem;
+    line-height: 1.45;
+}
+
+.sfLoginBrandArt.sapMVBox {
+    flex: 0 0 auto;
+    min-height: clamp(7rem, 18vh, 11rem);
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 120' fill='none' stroke='%231e5aa8' stroke-opacity='0.22' stroke-width='1.2'%3E%3Cpath d='M0 95 L40 95 L40 70 L55 70 L55 95 L75 95 L75 55 L95 55 L95 95 L120 95 L120 65 L145 65 L145 95 L165 95 L165 75 L185 75 L185 95 L210 95 L210 50 L235 50 L235 95 L255 95 L255 60 L275 60 L275 95 L300 95 L300 70 L320 70 L320 95 L340 95 L340 55 L365 55 L365 95 L390 95 L390 68 L410 68 L410 95 L430 95 L430 78 L450 78 L450 95 L480 95'/%3E%3Cpath d='M210 50 L220 38 L230 50 M235 38 L245 50'/%3E%3Ccircle cx='225' cy='32' r='3' fill='%231e5aa8' fill-opacity='0.15' stroke='none'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: min(100%, 28rem);
+    opacity: 0.95;
+}
+
+.sfLoginBrandArt::after {
+    content: "";
+    position: absolute;
+    left: -10%;
+    right: -10%;
+    bottom: 0;
+    height: 3.5rem;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath fill='%23c5daf5' fill-opacity='0.35' d='M0 40 Q 360 0 720 35 T 1440 25 L 1440 80 L 0 80 Z'/%3E%3C/svg%3E") center bottom / 100% 100% no-repeat;
+    pointer-events: none;
+}
+
+/* Right — form */
+.sfLoginFormPane.sapMVBox {
+    flex: 1 1 50%;
+    min-width: 0;
+    min-height: 100vh;
+    box-sizing: border-box;
+    background: #ffffff;
+    padding: clamp(1.5rem, 4vh, 3rem) clamp(1.25rem, 4vw, 3rem);
+    box-shadow: -0.5rem 0 2.5rem rgba(30, 72, 120, 0.06);
+}
+
+.sfLoginFormPaneInner.sapMVBox {
+    width: 100%;
+    max-width: 22.5rem;
+    margin: 0 auto;
+    gap: 2.25rem;
+}
+
+.sfLoginWelcomeTitle.sapMTitle {
+    color: #0f2744 !important;
+    font-weight: 700;
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    letter-spacing: -0.03em;
+    text-shadow: none;
+    line-height: 1.15;
+}
+
+.sfLoginWelcomeSubtitle {
+    margin-top: 0.55rem;
+    color: #5f7089;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.45;
+}
+
+.sfLoginFormStack.sapMVBox {
+    margin-top: 0.65rem;
+}
+
+.sfLoginFieldLabel.sapMLabel {
+    color: #0f2744;
+    font-weight: 700;
+    font-size: 0.875rem;
+}
+
+.sfLoginInputWrap.sapMHBox {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #c7d5df;
+    border-radius: 0.5rem;
+    background: #fbfdff;
+    padding: 0 0.45rem 0 0.75rem;
+    min-height: 3rem;
+    overflow: hidden;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.sfLoginInputWrap.sapMHBox:hover {
+    border-color: #9db8d8;
+}
+
+.sfLoginInputWrap.sapMHBox:focus-within {
+    border-color: #2979ff !important;
+    box-shadow: inset 0 0 0 1px rgba(41, 121, 255, 0.35);
+    background: #ffffff;
+}
+
+.sfLoginFieldIcon {
+    color: #7a8a9e;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+.sfLoginFieldIconLead {
+    margin-right: 0.35rem;
+}
+
+.sfLoginInput.sfInput .sapMInputBaseContentWrapper {
+    min-height: 2.85rem;
+    border: none !important;
+    border-radius: 0;
+    background: transparent !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+.sfLoginInput.sfInput.sapMFocus .sapMInputBaseContentWrapper,
+.sfLoginInput.sfInput .sapMInputBaseContentWrapper:hover {
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* Native field: no inner dotted/outline ring (focus ring stays on .sfLoginInputWrap) */
+.sfLoginFormPane .sfLoginInputWrap input {
+    outline: none !important;
+    box-shadow: none !important;
+    background-color: transparent !important;
+}
+
+.sfLoginFormPane .sfLoginInputWrap input:focus {
+    outline: none !important;
+}
+
+.sfLoginFormPane .sfLoginInputWrap .sapMInputBaseInner,
+.sfLoginFormPane .sfLoginInputWrap input.sapMInputBaseInner {
+    outline: none !important;
+}
+
+.sfLoginFormPane .sfLoginInputWrap input::-moz-focus-inner {
+    border: 0;
+}
+
+/* Chrome / Edge autofill — remove blue tint inside fields */
+.sfLoginFormPane .sfLoginInputWrap input:-webkit-autofill,
+.sfLoginFormPane .sfLoginInputWrap input:-webkit-autofill:hover,
+.sfLoginFormPane .sfLoginInputWrap input:-webkit-autofill:focus,
+.sfLoginFormPane .sfLoginInputWrap input:-webkit-autofill:active {
+    -webkit-text-fill-color: #0f2744 !important;
+    caret-color: #0f2744;
+    box-shadow: 0 0 0 62.5rem #fbfdff inset !important;
+    -webkit-box-shadow: 0 0 0 62.5rem #fbfdff inset !important;
+    transition: background-color 99999s ease-out;
+}
+
+.sfLoginInputWrap.sapMHBox:focus-within input:-webkit-autofill,
+.sfLoginInputWrap.sapMHBox:focus-within input:-webkit-autofill:focus {
+    box-shadow: 0 0 0 62.5rem #ffffff inset !important;
+    -webkit-box-shadow: 0 0 0 62.5rem #ffffff inset !important;
+}
+
+.sfLoginEyeBtn.sapMBtn {
+    min-width: 2.25rem;
+    width: 2.25rem;
+    height: 2.25rem;
+    padding: 0;
+    flex-shrink: 0;
+}
+
+.sfLoginEyeBtn .sapMBtnIcon {
+    color: #7a8a9e;
+    font-size: 1rem;
+}
+
+.sfLoginEyeBtn:hover .sapMBtnIcon {
+    color: #1e5aa8;
+}
+
+.sfLoginButton {
+    margin-top: 0.75rem;
+}
+
+.sfLoginButton .sapMBtnInner {
+    height: 3rem;
+    border-radius: 0.375rem;
+    background: #2979ff;
+    border-color: #2979ff;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.sfLoginButton .sapMBtnInner:hover {
+    background: #1e5aa8;
+    border-color: #1e5aa8;
+}
+
+@media (max-width: 52rem) {
+    .sfLoginSplit.sapMHBox {
+        flex-direction: column;
+    }
+
+    .sfLoginBrandPane.sapMVBox,
+    .sfLoginFormPane.sapMVBox {
+        flex: 1 1 auto;
+        min-height: 0;
+        width: 100%;
+    }
+
+    .sfLoginBrandPane.sapMVBox {
+        min-height: clamp(16rem, 42vh, 26rem);
+    }
+
+    .sfLoginFormPane.sapMVBox {
+        min-height: 0;
+        box-shadow: 0 -0.35rem 2rem rgba(30, 72, 120, 0.06);
+    }
+
+    .sfLoginBrandArt.sapMVBox {
+        min-height: clamp(5rem, 14vh, 8rem);
+    }
+}
+
+.sfPage .sapMPageHeader {
+    border-bottom: none;
+    background: transparent;
+    box-shadow: none;
+}
+
+.sfDashboardPage {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #f7fbff 0%, #f2f7ff 35%, #ffffff 100%);
+}
+
+.sfDashboardPage .sapMPageHeader {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.sfDashboardPage .sapMPageHeader .sapMIBar.sapMBar {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.sfDashboardPage .sapMPageHeader .sapMBarMiddle {
+    width: 100%;
+}
+
+.sfOrdersPage {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #f7fbff 0%, #f2f7ff 42%, #ffffff 100%);
+}
+
+/* Orders list: page header bar — same palette / glass feel as dashboard shell */
+.sfOrdersPage .sapMPageHeader {
+    padding: 0;
+    box-shadow: none;
+}
+
+.sfOrdersPage .sapMPageHeader .sapMIBar.sapMBar {
+    min-height: clamp(4.5rem, 9vh, 5.75rem);
+    padding: 0.65rem clamp(0.75rem, 2.5vw, 1.75rem);
+    box-sizing: border-box;
+    background: linear-gradient(135deg, rgba(245, 250, 255, 0.97) 0%, rgba(234, 244, 255, 0.94) 42%, rgba(220, 238, 255, 0.92) 100%) !important;
+    border: none;
+    border-bottom: 1px solid rgba(41, 121, 255, 0.14);
+    box-shadow:
+        0 0.25rem 0 rgba(255, 255, 255, 0.5) inset,
+        0 1rem 2rem rgba(41, 96, 155, 0.09);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.sfOrdersPage .sapMPageHeader .sapMBarLeft,
+.sfOrdersPage .sapMPageHeader .sapMBarPH,
+.sfOrdersPage .sapMPageHeader .sapMBarRight {
+    align-items: center;
+}
+
+.sfOrdersPage .sapMPageHeader .sapMBtnTransparent .sapMBtnIcon {
+    color: #1e5aa8;
+}
+
+.sfOrdersPage .sapMPageHeader .sapMBtnTransparent .sapMBtnContent {
+    color: #142f43;
+    font-weight: 600;
+}
+
+.sfOrdersPage .sapMPageHeader .sapMTitle {
+    color: #0f2744 !important;
+    font-family: Inter, "72", "72full", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    text-shadow: none;
+}
+
+.sfOrdersPage .sapMPageHeader .sapMBarChildFirstChild > .sapMBtn {
+    color: #1e5aa8;
+}
+
+.sfOrdersHeaderBtn.sapMBtn {
+    min-width: 2.5rem;
+    height: 2.65rem;
+}
+
+.sfOrdersHeaderBtn.sapMBtn .sapMBtnInner {
+    border-radius: 0.65rem;
+    border: 1px solid rgba(41, 121, 255, 0.18);
+    background: rgba(255, 255, 255, 0.55);
+}
+
+.sfOrdersHeaderBtn.sapMBtn:hover:not(:disabled) .sapMBtnInner {
+    background: rgba(255, 255, 255, 0.88);
+    border-color: rgba(41, 121, 255, 0.28);
+    box-shadow: 0 0.25rem 0.85rem rgba(41, 121, 255, 0.1);
+}
+
+.sfOrdersHeaderExportBtn.sapMBtn .sapMBtnInner {
+    padding-left: 0.85rem;
+    padding-right: 0.85rem;
+}
+
+.sfOrdersHeaderSearch.sapMSF {
+    min-height: 2.65rem;
+    width: min(22rem, 36vw) !important;
+    max-width: 100%;
+}
+
+.sfOrdersHeaderSearch .sapMSFF {
+    border-radius: 0.65rem;
+    border: 1px solid rgba(41, 121, 255, 0.2);
+    background: rgba(255, 255, 255, 0.72);
+    box-shadow: 0 0.15rem 0.5rem rgba(41, 96, 155, 0.06);
+    min-height: 2.65rem;
+}
+
+.sfOrdersHeaderSearch.sapMFocus .sapMSFF,
+.sfOrdersHeaderSearch:hover .sapMSFF {
+    border-color: rgba(30, 90, 168, 0.35);
+    background: rgba(255, 255, 255, 0.92);
+    box-shadow: 0 0 0 0.125rem rgba(41, 121, 255, 0.12);
+}
+
+.sfOrdersContent {
+    padding: 4rem 1.5rem 2rem;
+    box-sizing: border-box;
+    width: min(1200px, 100%);
+    margin: 0 auto;
+    gap: 1.25rem;
+}
+
+.sfOrdersTopBar {
+    padding: 1.35rem 1.35rem;
+    border-radius: 1.25rem;
+    background: linear-gradient(135deg, rgba(245, 250, 255, 0.92) 0%, rgba(234, 244, 255, 0.88) 50%, rgba(220, 238, 255, 0.85) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    box-shadow:
+        0 0.2rem 0 rgba(255, 255, 255, 0.4) inset,
+        0 1.25rem 2.25rem rgba(41, 96, 155, 0.08);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.sfOrdersPageTitle {
+    color: #142f43;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+}
+
+.sfOrdersPageSubtitle {
+    margin-top: 0.35rem;
+    color: #5f7089;
+}
+
+.sfOrdersPanel {
+    border-radius: 1.5rem;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.98);
+    border: 1px solid rgba(41, 121, 255, 0.12);
+    box-shadow: 0 1.75rem 2.5rem rgba(41, 96, 155, 0.08);
+}
+
+.sfOrdersPanel .sapMPanelHeader {
+    padding: 1.1rem 1.25rem;
+}
+
+.sfOrdersTable .sapUiTable {
+    background: transparent;
+}
+
+.sfOrdersTable .sapUiTableCell {
+    padding: 1rem 0.85rem;
+}
+
+.sfOrdersTable .sapUiTableCellText,
+.sfOrdersTable .sapUiTableHeaderCellText {
+    color: #1d2b3a;
+}
+
+.sfOrdersTable .sapUiTableHeaderCell {
+    background: rgba(41, 121, 255, 0.06);
+}
+
+.sfOrdersTable .sapUiTableRowHvr,
+.sfOrdersTable .sapUiTableRowSel {
+    background: rgba(41, 121, 255, 0.08);
+}
+
+.sfOrdersTable .sapUiTableNoData {
+    color: #6b7586;
+}
+
+/* Premium dashboard shell (glass + gradient + waves) — full-width, right-pinned actions */
+.sfShellBarWrap.sapMTB {
+    font-family: Inter, "72", "72full", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0;
+    min-height: clamp(110px, 11.5vh, 130px);
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.sfShellBarWrap.sapMTB > .sapMFlexItem {
+    flex: 1 1 auto;
+    flex-shrink: 0;
+    min-width: 0;
+    max-width: 100%;
+    align-self: stretch;
+    min-height: clamp(110px, 11.5vh, 130px);
+}
+
+.sfShellBarWrap .sapMTBTransparent {
+    background: transparent;
+}
+
+.sfShellBarInset {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    min-height: clamp(110px, 11.5vh, 130px);
+    align-items: stretch;
+}
+
+.sfShellBarCard {
+    position: relative;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: clamp(110px, 11.5vh, 130px);
+    flex-shrink: 0;
+    padding: 1.5rem clamp(1.25rem, 2.75vw, 2.5rem);
+    border-radius: 0;
+    overflow: hidden;
+    isolation: isolate;
+    background: linear-gradient(135deg, rgba(245, 250, 255, 0.94) 0%, rgba(234, 244, 255, 0.9) 42%, rgba(220, 238, 255, 0.88) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    box-shadow:
+        0 0.35rem 0 rgba(255, 255, 255, 0.45) inset,
+        0 1px 0 rgba(180, 210, 245, 0.35) inset,
+        0 1.25rem 2.5rem rgba(41, 96, 155, 0.1),
+        0 0.35rem 0.85rem rgba(30, 72, 120, 0.06);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    transition: box-shadow 280ms ease, border-color 280ms ease, transform 280ms ease;
+}
+
+.sfShellBarCard::before {
+    content: "";
+    position: absolute;
+    inset: -40% -20% auto -20%;
+    height: 120%;
+    background: radial-gradient(ellipse 80% 55% at 18% 12%, rgba(255, 255, 255, 0.55) 0%, transparent 58%),
+        radial-gradient(ellipse 70% 50% at 88% 8%, rgba(220, 238, 255, 0.5) 0%, transparent 55%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.sfShellBarCard::after {
+    content: "";
+    position: absolute;
+    left: -5%;
+    right: -5%;
+    bottom: -0.35rem;
+    height: 3.25rem;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath fill='%23DCEEFF' fill-opacity='0.22' d='M0 80 C 220 20 420 120 720 70 C 1020 20 1220 100 1440 55 L 1440 120 L 0 120 Z'/%3E%3Cpath fill='%23EAF4FF' fill-opacity='0.18' d='M0 95 C 260 40 480 115 740 78 C 1000 42 1180 105 1440 72 L 1440 120 L 0 120 Z'/%3E%3C/svg%3E") center bottom / 100% 100% no-repeat;
+    opacity: 0.9;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.sfShellBarCard:hover {
+    box-shadow:
+        0 0.35rem 0 rgba(255, 255, 255, 0.55) inset,
+        0 1px 0 rgba(180, 210, 245, 0.45) inset,
+        0 1.5rem 2.85rem rgba(41, 121, 255, 0.12),
+        0 0.5rem 1.1rem rgba(30, 72, 120, 0.08);
+    border-color: rgba(255, 255, 255, 0.85);
+}
+
+.sfShellBarCard > * {
+    position: relative;
+    z-index: 1;
+}
+
+.sfShellBarGroup {
+    display: flex;
+}
+
+.sfShellBarLeft {
+    min-width: 0;
+    flex: 1 1 auto;
+    justify-content: flex-start;
+}
+
+.sfShellBarRight {
+    flex: 0 0 auto;
+    margin-left: auto;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.sfShellBrandRing {
+    width: 3.65rem;
+    height: 3.65rem;
+    min-width: 3.65rem;
+    border-radius: 50%;
+    box-sizing: border-box;
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.75) 0%, rgba(234, 244, 255, 0.55) 100%);
+    border: 2px solid rgba(41, 121, 255, 0.42);
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5) inset, 0 0.35rem 0.85rem rgba(41, 121, 255, 0.12);
+    transition: border-color 220ms ease, box-shadow 220ms ease, transform 220ms ease;
+}
+
+.sfShellBarCard:hover .sfShellBrandRing {
+    border-color: rgba(30, 90, 168, 0.55);
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.6) inset, 0 0.5rem 1.1rem rgba(41, 121, 255, 0.16);
+}
+
+.sfShellBrandIcon {
+    font-size: 1.5rem;
+    color: #1e5aa8;
+    opacity: 0.95;
+}
+
+.sfShellTitles .sfShellTitle {
+    margin: 0;
+    padding: 0;
+    font-family: inherit;
+    font-size: 1.125rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #0f2744;
+    line-height: 1.2;
+}
+
+.sfShellTitles .sfShellSubtitle {
+    margin-top: 0.25rem;
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #5f7089;
+    letter-spacing: 0.01em;
+    line-height: 1.25;
+}
+
+.sfShellUserBlock,
+.sfShellPlantBlock {
+    display: flex;
+    align-items: center;
+    padding: 0.35rem 0.5rem;
+    border-radius: 0.75rem;
+    transition: background 220ms ease, box-shadow 220ms ease;
+}
+
+.sfShellUserBlock:hover,
+.sfShellPlantBlock:hover {
+    background: rgba(255, 255, 255, 0.42);
+    box-shadow: 0 0 0 1px rgba(41, 121, 255, 0.08);
+}
+
+.sfShellUserAvatarRing {
+    width: 2.95rem;
+    height: 2.95rem;
+    min-width: 2.95rem;
+    border-radius: 50%;
+    background: linear-gradient(160deg, #f5faff 0%, #eaf4ff 100%);
+    border: 1px solid rgba(41, 121, 255, 0.2);
+    box-shadow: 0 0.2rem 0.55rem rgba(41, 96, 155, 0.1);
+}
+
+.sfShellUserAvatarIcon {
+    font-size: 1.28rem;
+    color: #1e5aa8;
+}
+
+.sfShellUserInfo,
+.sfShellPlantInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0.15rem;
+    line-height: 1.15;
+    min-width: 0;
+}
+
+.sfShellUserName,
+.sfShellPlantName {
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #142f43;
+    letter-spacing: -0.01em;
+}
+
+.sfShellUserMeta,
+.sfShellPlantMeta {
+    font-family: inherit;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: #6b7c92;
+    letter-spacing: 0.02em;
+}
+
+.sfShellDivider {
+    align-self: stretch;
+    width: 1px;
+    min-height: clamp(3.5rem, 8vh, 5.5rem);
+    margin: 0 0.15rem;
+    background: linear-gradient(180deg, rgba(41, 121, 255, 0) 0%, rgba(41, 121, 255, 0.18) 22%, rgba(41, 121, 255, 0.22) 50%, rgba(41, 121, 255, 0.18) 78%, rgba(41, 121, 255, 0) 100%);
+    box-shadow: 1px 0 0 rgba(255, 255, 255, 0.65);
+    flex-shrink: 0;
+}
+
+.sfShellPlantIconWrap {
+    width: 2.65rem;
+    height: 2.65rem;
+    min-width: 2.65rem;
+    border-radius: 0.55rem;
+    background: rgba(41, 121, 255, 0.08);
+    border: 1px solid rgba(41, 121, 255, 0.14);
+}
+
+.sfShellPlantIconGlyph {
+    font-size: 1.15rem;
+    color: #1e5aa8;
+}
+
+.sfShellChevron {
+    font-size: 0.65rem;
+    color: #5f7089;
+    margin-left: 0.15rem;
+    opacity: 0.85;
+    transition: color 200ms ease, transform 200ms ease;
+}
+
+.sfShellPlantBlock:hover .sfShellChevron {
+    color: #1e5aa8;
+    transform: translateY(1px);
+}
+
+.sfShellTitle,
+.sfMainTitle {
+    color: #11223b;
+    font-weight: 700;
+}
+
+.sfShellSubtitle,
+.sfMainSubtitle,
+.sfCardSubtitle,
+.sfCardLabel {
+    color: #6b7586;
+}
+
+.sfDashboardContent {
+    padding: clamp(3.5rem, 6vw, 6rem) 1.5rem 2rem;
+    box-sizing: border-box;
+    width: min(1200px, 100%);
+    margin: 0 auto;
+}
+
+.sfHero {
+    max-width: 760px;
+    width: 100%;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.sfStatusPill {
+    padding: 0.55rem 1rem;
+    border-radius: 999px;
+    background: rgba(45, 184, 114, 0.12);
+    color: #176738;
+    font-weight: 600;
+}
+
+.sfStatusIcon {
+    color: #1d8b4f;
+}
+
+.sfAccentLine {
+    width: 5rem;
+    height: 0.25rem;
+    border-radius: 999px;
+    background: #2979ff;
+}
+
+.sfMainTitle {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    line-height: 1.02;
+}
+
+.sfMainSubtitle {
+    max-width: 34rem;
+    text-align: center;
+    font-size: 1.05rem;
+}
+
+.sfCardGrid {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(220px, 1fr));
+    gap: 1.75rem;
+}
+
+.sfCard {
+    min-height: 220px;
+    border-radius: 20px;
+    border: 1px solid rgba(41, 121, 255, 0.12);
+    background: rgba(255, 255, 255, 0.98);
+    box-shadow: 0 1.5rem 2.5rem rgba(41, 96, 155, 0.08);
+    transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+    overflow: hidden;
+}
+
+.sfCard:hover,
+.sfCard:focus {
+    transform: translateY(-0.35rem);
+    box-shadow: 0 2.3rem 3rem rgba(41, 96, 155, 0.14);
+    border-color: rgba(41, 121, 255, 0.2);
+}
+
+.sfCardInner {
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.5rem;
+    min-height: 220px;
+}
+
+.sfCardHeader {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.sfCardBody {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+}
+
+.sfCardHeader .sfCardTitle {
+    font-size: 1.05rem;
+    line-height: 1.2;
+}
+
+.sfCardHeader .sfCardSubtitle {
+    color: #6b7586;
+    font-size: 0.95rem;
+}
+
+.sfCardIconContainer {
+    width: 5rem;
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 1.25rem;
+    background: rgba(41, 121, 255, 0.08);
+}
+
+.sfCardIcon {
+    font-size: 1.6rem;
+    color: #2979ff;
+}
+
+.sfCardMetric {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.35rem;
+}
+
+.sfCardValue {
+    font-size: clamp(2rem, 3vw, 2.8rem);
+    font-weight: 800;
+    color: #1c3a5e;
+}
+
+.sfCardLabel {
+    font-size: 0.95rem;
+    color: #6b7586;
+}
+
+.sfFooterContent {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.sfCardIconContainer {
+    min-width: 4.5rem;
+    min-height: 4.5rem;
+    border-radius: 1rem;
+    background: rgba(41, 121, 255, 0.08);
+}
+
+.sfCardIcon {
+    font-size: 1.5rem;
+    color: #2979ff;
+}
+
+.sfCardText {
+    flex: 1;
+    min-width: 0;
+}
+
+.sfCardTitle {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 0.35rem;
+    color: #142f43;
+}
+
+.sfCardSubtitle {
+    font-size: 0.95rem;
+}
+
+.sfCardStats {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.4rem;
+}
+
+.sfCardValue {
+    font-size: 2.35rem;
+    font-weight: 800;
+    color: #2979ff;
+}
+
+.sfCardLabel {
+    font-size: 0.95rem;
+    color: #6b7586;
+}
+
+.sfCardGhostIcon {
+    font-size: 1.35rem;
+    color: rgba(41, 121, 255, 0.18);
+}
+
+.sfFooterToolbar {
+    min-height: 80px;
+    background: #eef5ff;
+    border-top: 1px solid rgba(41, 121, 255, 0.22);
+    padding: 0;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.sfFooterContent {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80px;
+    padding: 0 1.5rem;
+}
+
+.sfLogoutButton .sapMBtn {
+    min-height: auto;
+}
+
+.sfLogoutButton .sapMBtnInner {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    border-radius: 999px;
+    border: 1px solid rgba(41, 121, 255, 0.28);
+    background: rgba(255, 255, 255, 0.95) !important;
+    color: #2979ff !important;
+    padding: 0.95rem 2rem;
+    min-width: 220px;
+    width: auto;
+    box-shadow: 0 10px 24px rgba(41, 121, 255, 0.08);
+}
+
+.sfLogoutButton:hover .sapMBtnInner {
+    background: rgba(255, 255, 255, 1) !important;
+}
+
+.sfLogoutButton .sapMBtnIcon,
+.sfLogoutButton .sapMBtnContent {
+    color: #2979ff !important;
+}
+
+.sfLogoutButton .sapMBtnContent {
+    font-weight: 700;
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+
+/* Period Selection Dialog Styles */
+.sfPeriodDialog .sapMDialogBox {
+    border-radius: 1rem;
+    box-shadow: 0 3rem 5rem rgba(41, 96, 155, 0.15);
+}
+
+.sfPeriodDialog .sapMDialogHeader {
+    background: linear-gradient(135deg, #2979ff 0%, #1e5aa8 100%);
+    border: none;
+    padding: 1.5rem 2rem;
+}
+
+.sfPeriodDialog .sapMDialogTitle {
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 1.15rem;
+    letter-spacing: -0.02em;
+}
+
+.sfPeriodDialogContent {
+    padding: 2rem;
+    gap: 1.25rem;
+}
+
+.sfPeriodLabel {
+    font-weight: 600;
+    color: #142f43;
+    margin-bottom: 0.5rem !important;
+    font-size: 0.95rem;
+}
+
+.sfPeriodInput .sapMInputBase {
+    border: 1px solid rgba(41, 121, 255, 0.2);
+    border-radius: 0.5rem;
+    background: #fbfdff;
+    padding: 0.65rem 0.85rem;
+}
+
+.sfPeriodInput .sapMInputBase:focus,
+.sfPeriodInput .sapMInputBase:hover {
+    border-color: #2979ff;
+    box-shadow: 0 0 0 0.15rem rgba(41, 121, 255, 0.12);
+}
+
+.sfPeriodSelect .sapMSelect {
+    border: 1px solid rgba(41, 121, 255, 0.2);
+    border-radius: 0.5rem;
+    background: #fbfdff;
+}
+
+.sfPeriodSelect .sapMSelectListItem:hover {
+    background: rgba(41, 121, 255, 0.08);
+}
+
+.sfPeriodDialog .sapMDialogFooter {
+    padding: 1.5rem 2rem;
+    border-top: 1px solid rgba(41, 121, 255, 0.1);
+    background: rgba(41, 121, 255, 0.02);
+    gap: 0.75rem;
+}
+
+.sfPeriodDialog .sapMBtn-Emphasized .sapMBtnInner {
+    background: linear-gradient(135deg, #2979ff 0%, #1e5aa8 100%);
+    border: none;
+    border-radius: 0.5rem;
+    padding: 0.75rem 2rem;
+    font-weight: 600;
+}
+
+.sfPeriodDialog .sapMBtn-Emphasized .sapMBtnInner:hover {
+    background: linear-gradient(135deg, #1e5aa8 0%, #164385 100%);
+}
+
+@media (max-width: 64rem) {
+    .sfDashboardContent {
+        padding: clamp(2.75rem, 5vw, 4.5rem) 1.25rem 1.5rem;
+    }
+
+    .sfCardGrid {
+        grid-template-columns: repeat(2, minmax(240px, 1fr));
+    }
+
+    .sfCardInner {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: left;
+    }
+
+    .sfCardStats {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 48rem) {
+    .sfShellBarCard {
+        flex-direction: column;
+        align-items: stretch !important;
+        gap: 1rem;
+        min-height: clamp(110px, 11.5vh, 130px);
+        flex-shrink: 0;
+        padding: 1.5rem 1.25rem 1.5rem;
+    }
+
+    .sfShellBarLeft,
+    .sfShellBarRight {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .sfShellBarLeft {
+        justify-content: flex-start;
+    }
+
+    .sfShellBarRight {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        justify-content: flex-start;
+    }
+
+    .sfShellDivider {
+        display: none;
+    }
+
+    .sfCardInner {
+        gap: 1rem;
+    }
+
+    .sfStatusPill {
+        padding: 0.45rem 0.85rem;
+    }
+}
+

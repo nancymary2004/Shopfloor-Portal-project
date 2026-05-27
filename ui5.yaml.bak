@@ -1,0 +1,22 @@
+specVersion: "3.1"
+metadata:
+  name: shopfloor-portal
+type: application
+framework:
+  name: SAPUI5
+  version: 1.120.0
+  libraries:
+    - name: sap.ui.core
+    - name: sap.m
+    - name: sap.ui.layout
+    - name: sap.f
+    - name: sap.ui.table
+server:
+  customMiddleware:
+  - name: ui5-middleware-simpleproxy
+    afterMiddleware: compression
+    configuration:
+      baseUri: "http://AZKTLDS5CP.kcloud.com:8000"
+      mountPath: "/sap"
+      username: "K902059"
+      password: "Nancy@2059"

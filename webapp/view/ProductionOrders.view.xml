@@ -1,0 +1,65 @@
+<mvc:View controllerName="shopfloor.controller.ProductionOrders" xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" xmlns:f="sap.f" xmlns:core="sap.ui.core" xmlns:table="sap.ui.table">
+    <Page id="ordersPage" title="Production Orders" showNavButton="true" navButtonPress="onNavBack" class="sfOrdersPage">
+        <headerContent>
+            <SearchField class="sfOrdersHeaderSearch" search="onSearch" width="280px" placeholder="Search"/>
+            <Button class="sfOrdersHeaderBtn" icon="sap-icon://sort" type="Transparent" press="onSortPress" tooltip="Sort"/>
+        </headerContent>
+        <content>
+            <VBox class="sfOrdersContent" width="100%" alignItems="Stretch" gap="2rem">
+                <table:Table id="ordersTable" class="sfOrdersTable" visibleRowCountMode="Fixed" enableBusyIndicator="true" selectionMode="None" noData="{i18n>noData}">
+                        <table:columns>
+                    <table:Column>
+                        <Label text="{i18n>orderNumber}"/>
+                        <table:template>
+                            <Text text="{path: 'ordernumber', formatter: '.formatter.formatId'}"/>
+                        </table:template>
+                    </table:Column>
+                    <table:Column>
+                        <Label text="{i18n>material}"/>
+                        <table:template>
+                            <Text text="{path: 'material', formatter: '.formatter.formatId'}"/>
+                        </table:template>
+                    </table:Column>
+                    <table:Column>
+                        <Label text="{i18n>plant}"/>
+                        <table:template>
+                            <Text text="{path: 'plant', formatter: '.formatter.formatId'}"/>
+                        </table:template>
+                    </table:Column>
+                    <table:Column>
+                        <Label text="{i18n>quantity}"/>
+                        <table:template>
+                            <Text text="{quantity}"/>
+                        </table:template>
+                    </table:Column>
+                    <table:Column>
+                        <Label text="{i18n>startDate}"/>
+                        <table:template>
+                            <Text text="{path: 'startdate', formatter: '.formatter.formatDate'}"/>
+                        </table:template>
+                    </table:Column>
+                    <table:Column>
+                        <Label text="{i18n>endDate}"/>
+                        <table:template>
+                            <Text text="{path: 'enddate', formatter: '.formatter.formatDate'}"/>
+                        </table:template>
+                    </table:Column>
+                    <table:Column>
+                        <Label text="{i18n>status}"/>
+                        <table:template>
+                            <Text text="{path: 'status', formatter: '.formatter.formatStatus'}"/>
+                        </table:template>
+                    </table:Column>
+                </table:columns>
+            </table:Table>
+            </VBox>
+        </content>
+        <footer>
+            <Toolbar class="sfFooterToolbar">
+                <HBox class="sfFooterContent" alignItems="Center" justifyContent="Center" width="100%">
+                    <Button icon="sap-icon://log" text="{i18n>logout}" iconFirst="true" type="Transparent" class="sfLogoutButton" press="onLogoutPress" />
+                </HBox>
+            </Toolbar>
+        </footer>
+    </Page>
+</mvc:View>
